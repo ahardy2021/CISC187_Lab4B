@@ -1,4 +1,4 @@
-# REASONING FOR LOGIC
+# JUSTIFICATION
 There is a major issue with determining which sort type is "fastest" in this code.
 That issue is: we do not necessarily know how fast CPU -> L1 cache write speed is.
 
@@ -24,3 +24,7 @@ If an array is more "sorted", that means it's closer to the best case for insert
 In that case, we choose insertion sort, as its lower total operations should be beneficial.
 Otherwise, we choose selection sort, as it's lower usage of read operations becomes less relevant,
 and is offset by insertion sort's higher operations.
+
+To be quite honest, the time difference outside of best-case sorting doesn't matter, so always choosing insertion
+sort could be beneficial in its own right, since you don't need to worry about spending time determining
+which one is faster. Big-O fights Big-O, and nobody wins in the end.
