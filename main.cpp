@@ -1,0 +1,26 @@
+#include <iostream>
+#include <random>
+#include "sort.hpp"
+
+int main() {
+    // prompt the user to ask which part
+}
+
+std::random_device rd;
+std::mt19937 gen(rd());
+
+template<typename T>
+void partA(const T arr[], const size_t len) {
+
+
+
+    SORT_INFO algo_choice = sort_choose(arr, len);
+    // I don't really care about best/average/worst.
+    // Best gets given to selection, and everything else can be whatever.
+    // But, I try to be fair.
+
+    if (std::abs(algo_choice.power) == (len * (len - 1)) / 2) {
+        printf(algo_choice.type == SELECTION ? "Worst" : "Best");
+    }
+    printf("Average");
+}
